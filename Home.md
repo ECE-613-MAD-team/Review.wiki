@@ -49,3 +49,6 @@ Some old methods about Texture Synthesis:
 Some papers that using methods of Texture Synthesis which we could find more methods in their references:
 
 * EnhanceNet: Single Image Super-Resolution Through Automated Texture Synthesis
+
+Some papers with good related work section:
+2017-Improved Texture Networks: Maximizing Quality and Diversity in Feed-forward Stylization and Texture Synthesis
