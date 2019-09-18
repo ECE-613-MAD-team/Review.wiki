@@ -18,7 +18,7 @@ We got feature spaces from different methods of metric learning.
 
 ##### MAD
 
-##### GMAP
+##### GMAD
 
 Just for brief introduction. (We do not have too much data for this method)
 
