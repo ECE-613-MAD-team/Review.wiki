@@ -6,13 +6,17 @@
 
 #### Texture classfiers
 
-##### Metric learning for classifiers
+##### Neural Networks for classifiers
 
-We got feature spaces from different methods of metric learning.
+We got feature spaces from different.
 
 * Method 1
 * Method 2
 * ...
+
+#### Related Knowledge
+
+* GAN
 
 #### MAD functions
 
