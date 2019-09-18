@@ -51,4 +51,5 @@ Some papers that using methods of Texture Synthesis which we could find more met
 * EnhanceNet: Single Image Super-Resolution Through Automated Texture Synthesis
 
 Some papers with good related work section:
-2017-Improved Texture Networks: Maximizing Quality and Diversity in Feed-forward Stylization and Texture Synthesis
+
+* 2017-Improved Texture Networks: Maximizing Quality and Diversity in Feed-forward Stylization and Texture Synthesis
