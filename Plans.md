@@ -35,10 +35,14 @@ Knowing those popular methods for Texture Synthesis.
 Report almost all done.
 Codes?
 
-### Final week (10.11 - 10.17)
+### Fifth week (10.11 - 10.18)
+
+* Another week for writing the report
+
+### Final week (10.18 - 10.24)
 
 * Proofread our report
 * Prepare for the pre
 
-* Review pre due: 10.17
-* Review report due: 10.18
+* Review pre due: 10.24
+* Review report due: 10.25
